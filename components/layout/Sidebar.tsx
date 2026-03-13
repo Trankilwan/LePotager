@@ -2,15 +2,17 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Leaf, CalendarDays, LayoutGrid } from "lucide-react";
+import { Leaf, CalendarDays, LayoutGrid, Search } from "lucide-react";
 import clsx from "clsx";
 import { SAISONS } from "@/lib/legumes";
 import type { Saison } from "@/lib/types";
+import { useSearch } from "@/components/search/SearchContext";
 
 const saisonOrder: Saison[] = ["printemps", "ete", "automne", "hiver"];
 
 export default function Sidebar() {
   const pathname = usePathname();
+  const { open } = useSearch();
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
@@ -35,6 +37,18 @@ export default function Sidebar() {
 
       {/* Navigation */}
       <nav className="flex-1 px-3 py-4 space-y-6">
+
+        {/* Recherche */}
+        <button
+          onClick={open}
+          className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-stone-400 bg-stone-800/60 hover:bg-stone-800 hover:text-stone-200 transition-all duration-150 group"
+        >
+          <Search size={15} className="shrink-0" />
+          <span className="flex-1 text-left">Rechercher...</span>
+          <kbd className="text-xs bg-stone-700 text-stone-400 px-1.5 py-0.5 rounded group-hover:bg-stone-600">
+            ⌘K
+          </kbd>
+        </button>
 
         {/* Aujourd'hui */}
         <div>
