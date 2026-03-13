@@ -1,0 +1,398 @@
+[
+  {
+    "nom": "Artichaut",
+    "slug": "artichaut",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [5, 6, 7, 8, 9, 10],
+    "description": "L'artichaut est un légume originaire du bassin méditerranéen. On consomme son fond et la base de ses feuilles. Riche en fibres et antioxydants, il est excellent pour le foie.",
+    "recettes": ["Artichaut vinaigrette", "Fond d'artichaut au gratin", "Risotto aux artichauts"]
+  },
+  {
+    "nom": "Asperge",
+    "slug": "asperge",
+    "emoji": "🌱",
+    "categorie": "commun",
+    "mois": [4, 5, 6],
+    "description": "L'asperge est le légume emblématique du printemps. Blanche, verte ou violette, elle est délicate et raffinée. Très riche en vitamines B9 et K.",
+    "recettes": ["Asperges hollandaise", "Quiche aux asperges", "Risotto aux asperges vertes"]
+  },
+  {
+    "nom": "Aubergine",
+    "slug": "aubergine",
+    "emoji": "🍆",
+    "categorie": "commun",
+    "mois": [7, 8, 9, 10],
+    "description": "L'aubergine, star de la cuisine méditerranéenne, est charnue et savoureuse. Elle absorbe parfaitement les épices et les sauces. Excellente source de fibres.",
+    "recettes": ["Ratatouille", "Moussaka", "Aubergines à la parmesane", "Caviar d'aubergine"]
+  },
+  {
+    "nom": "Betterave",
+    "slug": "betterave",
+    "emoji": "🔴",
+    "categorie": "commun",
+    "mois": [6, 7, 8, 9, 10, 11],
+    "description": "La betterave rouge est sucrée et terreuse à la fois. Crue râpée ou cuite, elle apporte une belle couleur aux assiettes. Riche en folates et en nitrates.",
+    "recettes": ["Salade de betteraves", "Velouté de betterave", "Carpaccio de betterave au chèvre"]
+  },
+  {
+    "nom": "Brocoli",
+    "slug": "brocoli",
+    "emoji": "🥦",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2, 3, 4],
+    "description": "Le brocoli est un légume crucifère très nutritif, disponible presque toute l'année. Riche en vitamine C, K et en composés anticancéreux. À consommer encore légèrement croquant.",
+    "recettes": ["Gratin de brocoli", "Soupe de brocoli", "Brocoli rôti à l'ail", "Quiche brocoli-lardons"]
+  },
+  {
+    "nom": "Carotte",
+    "slug": "carotte",
+    "emoji": "🥕",
+    "categorie": "commun",
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "La carotte est l'un des légumes les plus polyvalents et populaires. Disponible toute l'année, elle est riche en bêta-carotène, précurseur de la vitamine A.",
+    "recettes": ["Carottes râpées", "Velouté de carottes au gingembre", "Tajine de carottes", "Cake aux carottes"]
+  },
+  {
+    "nom": "Céleri",
+    "slug": "celeri",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2, 3],
+    "description": "Le céleri-rave est un légume d'hiver au goût subtil et légèrement anisé. Peu calorique et très nutritif, il se prépare cru ou cuit. Indispensable dans le pot-au-feu.",
+    "recettes": ["Céleri rémoulade", "Velouté de céleri", "Gratin de céleri-rave", "Purée de céleri"]
+  },
+  {
+    "nom": "Champignon de Paris",
+    "slug": "champignon-de-paris",
+    "emoji": "🍄",
+    "categorie": "commun",
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "Le champignon de Paris est cultivé toute l'année en France. Doux et polyvalent, il se marie avec presque tout. Faible en calories et riche en sélénium.",
+    "recettes": ["Champignons sautés à l'ail", "Velouté de champignons", "Omelette aux champignons", "Pizza aux champignons"]
+  },
+  {
+    "nom": "Chou-fleur",
+    "slug": "chou-fleur",
+    "emoji": "⬜",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2, 3, 4],
+    "description": "Le chou-fleur est un légume crucifère polyvalent. Blanc, violet ou vert, il se déguste cru, cuit à la vapeur ou rôti. Très riche en vitamine C.",
+    "recettes": ["Gratin de chou-fleur", "Chou-fleur rôti épicé", "Soupe de chou-fleur", "Chou-fleur en pizza"]
+  },
+  {
+    "nom": "Chou blanc",
+    "slug": "chou-blanc",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2, 3],
+    "description": "Le chou blanc est robuste, économique et très nutritif. Excellent cru en salade ou fermenté en choucroute. Riche en vitamine C et fibres.",
+    "recettes": ["Choucroute alsacienne", "Salade de chou", "Chou farci", "Soupe au chou"]
+  },
+  {
+    "nom": "Concombre",
+    "slug": "concombre",
+    "emoji": "🥒",
+    "categorie": "commun",
+    "mois": [6, 7, 8, 9],
+    "description": "Le concombre est rafraîchissant et hydratant, composé à 95% d'eau. Idéal en été, il apporte légèreté et fraîcheur. Très faible en calories.",
+    "recettes": ["Tzatziki", "Gaspacho", "Salade grecque", "Concombre à la menthe"]
+  },
+  {
+    "nom": "Courgette",
+    "slug": "courgette",
+    "emoji": "🥒",
+    "categorie": "commun",
+    "mois": [6, 7, 8, 9],
+    "description": "La courgette est l'un des légumes les plus utilisés en été. Légère et délicate, elle absorbe les saveurs des autres ingrédients. Riche en potassium et vitamine B9.",
+    "recettes": ["Ratatouille", "Gratin de courgettes", "Tarte courgettes-chèvre", "Courgettes farcies"]
+  },
+  {
+    "nom": "Endive",
+    "slug": "endive",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [10, 11, 12, 1, 2, 3],
+    "description": "L'endive est le légume d'hiver par excellence. Légèrement amère, elle se mange crue en salade ou braisée. Très faible en calories et riche en inuline.",
+    "recettes": ["Salade d'endives aux noix", "Endives braisées au jambon", "Gratin d'endives", "Tarte tatin d'endives"]
+  },
+  {
+    "nom": "Épinard",
+    "slug": "epinard",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [3, 4, 5, 9, 10, 11],
+    "description": "L'épinard est un légume-feuille très nutritif. Riche en fer, calcium et vitamines, il se consomme cru ou cuit. Idéal en deux saisons : printemps et automne.",
+    "recettes": ["Épinards à la crème", "Soupe d'épinards", "Lasagnes aux épinards", "Omelette aux épinards"]
+  },
+  {
+    "nom": "Fenouil",
+    "slug": "fenouil",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [7, 8, 9, 10, 11],
+    "description": "Le fenouil a un goût anisé délicat et rafraîchissant. Croquant cru ou fondant cuit, il est excellent pour la digestion. Riche en fibres et vitamine C.",
+    "recettes": ["Salade de fenouil à l'orange", "Fenouil braisé", "Soupe de fenouil", "Daurade rôtie au fenouil"]
+  },
+  {
+    "nom": "Haricot vert",
+    "slug": "haricot-vert",
+    "emoji": "🫘",
+    "categorie": "commun",
+    "mois": [7, 8, 9],
+    "description": "Le haricot vert est un incontournable de l'été. Fin et croquant, il se déguste à peine blanchi. Riche en fibres, vitamine C et acide folique.",
+    "recettes": ["Haricots verts à l'ail", "Salade niçoise", "Haricots verts au beurre", "Wok de haricots verts"]
+  },
+  {
+    "nom": "Laitue",
+    "slug": "laitue",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [4, 5, 6, 7, 8, 9],
+    "description": "La laitue est la base de nombreuses salades. Fraîche et légère, elle est disponible du printemps à l'automne. Très hydratante et source de vitamine K.",
+    "recettes": ["Salade verte", "Salade César", "Wrap à la laitue", "Soupe de laitue"]
+  },
+  {
+    "nom": "Maïs",
+    "slug": "mais",
+    "emoji": "🌽",
+    "categorie": "commun",
+    "mois": [8, 9, 10],
+    "description": "Le maïs doux est un légume estival apprécié pour sa saveur sucrée. Consommé frais en été, il est source d'énergie et de fibres. Excellent grillé à la plancha.",
+    "recettes": ["Épi de maïs grillé", "Salade de maïs", "Soupe de maïs", "Galettes de maïs"]
+  },
+  {
+    "nom": "Navet",
+    "slug": "navet",
+    "emoji": "⚪",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2, 3],
+    "description": "Le navet est un légume racine d'automne et d'hiver au goût légèrement piquant. Excellent dans les ragoûts et pot-au-feu. Riche en vitamine C.",
+    "recettes": ["Navets glacés", "Pot-au-feu", "Navets à la crème", "Soupe de navets"]
+  },
+  {
+    "nom": "Petits pois",
+    "slug": "petits-pois",
+    "emoji": "🟢",
+    "categorie": "commun",
+    "mois": [5, 6, 7],
+    "description": "Les petits pois frais sont un délice de printemps éphémère. Sucrés et tendres, ils sont bien meilleurs frais que surgelés. Riches en protéines végétales et fibres.",
+    "recettes": ["Petits pois à la française", "Risotto aux petits pois", "Soupe de petits pois menthe", "Omelette aux petits pois"]
+  },
+  {
+    "nom": "Poireau",
+    "slug": "poireau",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2, 3, 4],
+    "description": "Le poireau est l'asperge du pauvre, dit-on. Doux et fondant, il est indispensable en hiver. Riche en flavonoïdes et vitamines K et B9.",
+    "recettes": ["Poireaux vinaigrette", "Vichyssoise", "Flamiche aux poireaux", "Gratin de poireaux"]
+  },
+  {
+    "nom": "Poivron",
+    "slug": "poivron",
+    "emoji": "🫑",
+    "categorie": "commun",
+    "mois": [7, 8, 9, 10],
+    "description": "Le poivron est un légume estival coloré et doux. Rouge, jaune ou vert, il apporte vitamines et saveur à tous les plats. Très riche en vitamine C.",
+    "recettes": ["Ratatouille", "Piperade basque", "Poivrons farcis", "Salade de poivrons grillés"]
+  },
+  {
+    "nom": "Pomme de terre",
+    "slug": "pomme-de-terre",
+    "emoji": "🥔",
+    "categorie": "commun",
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "La pomme de terre est le légume le plus consommé en France. Polyvalente et nourrissante, elle se prépare de mille façons. Source d'amidon, potassium et vitamine C.",
+    "recettes": ["Gratin dauphinois", "Vichyssoise", "Pommes sautées", "Hachis parmentier"]
+  },
+  {
+    "nom": "Radis",
+    "slug": "radis",
+    "emoji": "🔴",
+    "categorie": "commun",
+    "mois": [3, 4, 5, 6, 7, 8, 9],
+    "description": "Le radis est un légume croquant et piquant, symbole de l'apéritif à la française. Très rapide à faire pousser et peu calorique. Riche en vitamine C.",
+    "recettes": ["Radis beurre", "Salade de radis", "Radis en pickles", "Soupe de radis"]
+  },
+  {
+    "nom": "Tomate",
+    "slug": "tomate",
+    "emoji": "🍅",
+    "categorie": "commun",
+    "mois": [7, 8, 9, 10],
+    "description": "La tomate est la star de l'été. Rouge, jaune, verte, cerise ou ancienne, elle est délicieuse crue ou cuite. Très riche en lycopène, un puissant antioxydant.",
+    "recettes": ["Salade caprese", "Sauce tomate maison", "Tarte tatin de tomates", "Gaspacho"]
+  },
+  {
+    "nom": "Ail",
+    "slug": "ail",
+    "emoji": "🧄",
+    "categorie": "commun",
+    "mois": [6, 7, 8, 9, 10, 11, 12],
+    "description": "L'ail est un condiment incontournable de la cuisine française. Récolté en été, il se conserve de longs mois. Reconnu pour ses propriétés antibactériennes et cardiovasculaires.",
+    "recettes": ["Aïoli", "Beurre d'ail", "Soupe à l'ail", "Gigot d'agneau à l'ail"]
+  },
+  {
+    "nom": "Oignon",
+    "slug": "oignon",
+    "emoji": "🧅",
+    "categorie": "commun",
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "L'oignon est la base de presque toute la cuisine. Blanc, jaune ou rouge, cru ou cuit, il est indispensable. Riche en quercétine et composés soufrés bénéfiques.",
+    "recettes": ["Soupe à l'oignon gratinée", "Tarte aux oignons", "Oignons confits", "Chutney d'oignons"]
+  },
+  {
+    "nom": "Échalote",
+    "slug": "echalote",
+    "emoji": "🧅",
+    "categorie": "commun",
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "L'échalote est plus fine et délicate que l'oignon. Incontournable dans la cuisine française, elle parfume les vinaigrettes et les sauces. Très riche en antioxydants.",
+    "recettes": ["Sauce échalote-vin", "Échalotes confites", "Vinaigrette à l'échalote", "Magret sauce échalote"]
+  },
+  {
+    "nom": "Potimarron",
+    "slug": "potimarron",
+    "emoji": "🎃",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12],
+    "description": "Le potimarron a un goût de châtaigne unique. Sa peau se mange, ce qui en fait un légume pratique. Très riche en bêta-carotène et vitamines.",
+    "recettes": ["Velouté de potimarron", "Potimarron rôti", "Gratin de potimarron", "Curry de potimarron"]
+  },
+  {
+    "nom": "Courge butternut",
+    "slug": "courge-butternut",
+    "emoji": "🧡",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12],
+    "description": "La courge butternut est douce et crémeuse, parfaite pour les veloutés. Sa chair orangée est très riche en bêta-carotène. Elle se conserve plusieurs mois.",
+    "recettes": ["Velouté butternut-coco", "Risotto à la butternut", "Gratin de butternut", "Butternut rôtie au miel"]
+  },
+  {
+    "nom": "Panais",
+    "slug": "panais",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [10, 11, 12, 1, 2, 3],
+    "description": "Le panais ressemble à une carotte blanche avec un goût doux et sucré. Redécouvert ces dernières années, il était pourtant courant au Moyen-Âge. Excellent rôti.",
+    "recettes": ["Purée de panais", "Panais rôtis au miel", "Velouté de panais", "Chips de panais"]
+  },
+  {
+    "nom": "Topinambour",
+    "slug": "topinambour",
+    "emoji": "🟤",
+    "categorie": "rare",
+    "mois": [11, 12, 1, 2, 3],
+    "description": "Le topinambour, aussi appelé artichaut de Jérusalem, a un goût subtil entre artichaut et noisette. Très riche en inuline, excellent pour le microbiote. À redécouvrir !",
+    "recettes": ["Velouté de topinambour", "Topinambours sautés", "Gratin de topinambour", "Chips de topinambour"]
+  },
+  {
+    "nom": "Rutabaga",
+    "slug": "rutabaga",
+    "emoji": "🟡",
+    "categorie": "rare",
+    "mois": [10, 11, 12, 1, 2],
+    "description": "Le rutabaga est un croisement entre le chou et le navet. Robuste et savoureux, il était très consommé pendant la Seconde Guerre mondiale. Revient en force aujourd'hui.",
+    "recettes": ["Purée de rutabaga", "Rutabagas rôtis", "Pot-au-feu au rutabaga", "Gratin de rutabaga"]
+  },
+  {
+    "nom": "Mâche",
+    "slug": "mache",
+    "emoji": "🥬",
+    "categorie": "rare",
+    "mois": [10, 11, 12, 1, 2, 3],
+    "description": "La mâche est une salade d'hiver aux petites feuilles veloutées et douces. Très riche en oméga-3 et vitamine C, elle est précieuse en période hivernale.",
+    "recettes": ["Salade de mâche aux noix", "Mâche aux lardons", "Salade mâche-betterave", "Mâche aux pommes"]
+  },
+  {
+    "nom": "Roquette",
+    "slug": "roquette",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [4, 5, 6, 7, 8, 9],
+    "description": "La roquette a un goût peppery et légèrement amer très apprécié en Italie. Riche en nitrates et vitamines K, C et A. Pousse facilement au jardin.",
+    "recettes": ["Salade roquette-parmesan", "Pizza roquette-jambon", "Pesto de roquette", "Risotto à la roquette"]
+  },
+  {
+    "nom": "Blette",
+    "slug": "blette",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [6, 7, 8, 9, 10],
+    "description": "La blette, aussi appelée bette ou poirée, a des côtes blanches ou colorées et des feuilles vertes. Douce et légèrement terreuse. Riche en magnésium et vitamines.",
+    "recettes": ["Blettes à la crème", "Tarte aux blettes", "Gratin de blettes", "Blettes sautées à l'ail"]
+  },
+  {
+    "nom": "Chou de Bruxelles",
+    "slug": "chou-de-bruxelles",
+    "emoji": "🥦",
+    "categorie": "rare",
+    "mois": [10, 11, 12, 1, 2],
+    "description": "Le chou de Bruxelles est souvent mal-aimé mais délicieux bien préparé. Rôtis, ils deviennent croustillants et savoureux. Très riche en vitamine C et K.",
+    "recettes": ["Choux de Bruxelles rôtis au bacon", "Gratin de choux de Bruxelles", "Poêlée de choux de Bruxelles", "Soupe de choux de Bruxelles"]
+  },
+  {
+    "nom": "Salsifis",
+    "slug": "salsifis",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [10, 11, 12, 1, 2, 3],
+    "description": "Le salsifis est un légume racine oublié au goût délicat, entre artichaut et asperge. Riche en inuline et potassium. Un légume à redécouvrir absolument.",
+    "recettes": ["Salsifis à la crème", "Salsifis sautés", "Gratin de salsifis", "Salsifis en béchamel"]
+  },
+  {
+    "nom": "Crosne",
+    "slug": "crosne",
+    "emoji": "🟤",
+    "categorie": "rare",
+    "mois": [11, 12, 1, 2, 3],
+    "description": "Le crosne est un petit tubercule en spirale d'origine japonaise. Son goût rappelle l'artichaut et le salsifis. Rare et précieux, il fond dans la bouche.",
+    "recettes": ["Crosnes au beurre", "Crosnes sautés aux herbes", "Crosnes en salade", "Crosnes à la crème"]
+  },
+  {
+    "nom": "Pourpier",
+    "slug": "pourpier",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [6, 7, 8],
+    "description": "Le pourpier est une plante sauvage et cultivée très riche en oméga-3. Croquant et légèrement acide, il est délicieux en salade d'été. Utilisé depuis l'Antiquité.",
+    "recettes": ["Salade de pourpier", "Pourpier au vinaigre", "Soupe de pourpier", "Taboulé au pourpier"]
+  },
+  {
+    "nom": "Chou-rave",
+    "slug": "chou-rave",
+    "emoji": "🟢",
+    "categorie": "rare",
+    "mois": [5, 6, 7, 8, 9, 10],
+    "description": "Le chou-rave ressemble à un alien végétal avec sa forme sphérique. Son goût rappelle le radis doux et le brocoli. Excellent cru en lamelles ou cuit.",
+    "recettes": ["Chou-rave cru en salade", "Chou-rave sauté", "Velouté de chou-rave", "Chou-rave farci"]
+  },
+  {
+    "nom": "Potiron",
+    "slug": "potiron",
+    "emoji": "🎃",
+    "categorie": "rare",
+    "mois": [9, 10, 11, 12],
+    "description": "Le potiron est la plus grande des courges. Sa chair orangée est douce et sucrée, parfaite pour les soupes et gâteaux. Riche en bêta-carotène et vitamine A.",
+    "recettes": ["Soupe de potiron", "Tarte au potiron", "Potiron rôti", "Gâteau au potiron"]
+  },
+  {
+    "nom": "Pak choi",
+    "slug": "pak-choi",
+    "emoji": "🥬",
+    "categorie": "rare",
+    "mois": [4, 5, 6, 7, 8, 9, 10],
+    "description": "Le pak choi est un chou chinois à feuilles vertes et côtes blanches. Doux et légèrement croquant, il est délicieux sauté au wok. Très riche en calcium et vitamine C.",
+    "recettes": ["Pak choi sauté au sésame", "Pak choi au gingembre", "Soupe miso au pak choi", "Wok de pak choi"]
+  },
+  {
+    "nom": "Cresson",
+    "slug": "cresson",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [9, 10, 11, 12, 1, 2, 3, 4],
+    "description": "Le cresson de fontaine pousse dans les ruisseaux d'eau claire. Son goût poivré et légèrement âcre est unique. Champion toutes catégories en vitamines C et K.",
+    "recettes": ["Soupe au cresson", "Salade de cresson aux noix", "Sandwich au cresson", "Sauce verte au cresson"]
+  }
+]
