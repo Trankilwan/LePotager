@@ -1,0 +1,92 @@
+[
+  {
+    "nom": "Jitomate",
+    "slug": "jitomate",
+    "emoji": "🍅",
+    "categorie": "commun",
+    "translations": { "fr": "Tomate", "en": "Tomato" },
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "El jitomate es el ingrediente estrella de la cocina mexicana, base de salsas y guisos.",
+    "recettes": [
+      { "nom": "Pico de gallo fresco", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=pico+de+gallo" },
+      { "nom": "Sopa azteca de jitomate", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=sopa+azteca" },
+      { "nom": "Jitomates asados", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=jitomate+asado" },
+      { "nom": "Salsa roja casera", "type": "mijoté", "lienRecherche": "https://www.kiwilimon.com/buscador?q=salsa+roja" }
+    ]
+  },
+  {
+    "nom": "Chile Poblano",
+    "slug": "chile-poblano",
+    "emoji": "🌶️",
+    "categorie": "commun",
+    "translations": { "fr": "Piment Poblano", "en": "Poblano Pepper" },
+    "mois": [5, 6, 7, 8, 9, 10],
+    "description": "Chile emblemático de México, utilizado para los famosos chiles en nogada.",
+    "recettes": [
+      { "nom": "Rajas con crema", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=rajas+con+crema" },
+      { "nom": "Crema de chile poblano", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=crema+chile+poblano" },
+      { "nom": "Chiles rellenos", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=chiles+rellenos" },
+      { "nom": "Chiles en nogada", "type": "mijoté", "lienRecherche": "https://www.kiwilimon.com/buscador?q=chiles+en+nogada" }
+    ]
+  },
+  {
+    "nom": "Calabaza",
+    "slug": "calabaza",
+    "emoji": "🎃",
+    "categorie": "commun",
+    "translations": { "fr": "Courge", "en": "Squash" },
+    "mois": [7, 8, 9, 10, 11],
+    "description": "La calabaza es esencial en la gastronomía mexicana, desde la flor hasta la pulpa.",
+    "recettes": [
+      { "nom": "Ensalada de flor de calabaza", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=ensalada+flor+calabaza" },
+      { "nom": "Crema de calabaza", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=crema+calabaza" },
+      { "nom": "Calabaza al horno", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=calabaza+horno" },
+      { "nom": "Calabaza en tacha", "type": "dessert", "lienRecherche": "https://www.kiwilimon.com/buscador?q=calabaza+en+tacha" }
+    ]
+  },
+  {
+    "nom": "Nopales",
+    "slug": "nopales",
+    "emoji": "🌵",
+    "categorie": "commun",
+    "translations": { "fr": "Cactus Nopal", "en": "Prickly Pear Cactus" },
+    "mois": [3, 4, 5, 6, 7, 8],
+    "description": "Los nopales son un símbolo de México, ricos en fibra y con un sabor único.",
+    "recettes": [
+      { "nom": "Ensalada de nopales", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=ensalada+nopales" },
+      { "nom": "Sopa de nopales", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=sopa+nopales" },
+      { "nom": "Nopales asados", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=nopales+asados" },
+      { "nom": "Nopales en salsa verde", "type": "mijoté", "lienRecherche": "https://www.kiwilimon.com/buscador?q=nopales+salsa+verde" }
+    ]
+  },
+  {
+    "nom": "Chayote",
+    "slug": "chayote",
+    "emoji": "🥒",
+    "categorie": "commun",
+    "translations": { "fr": "Chayote", "en": "Chayote" },
+    "mois": [6, 7, 8, 9, 10, 11],
+    "description": "El chayote es una de las verduras más versátiles de la cocina mexicana.",
+    "recettes": [
+      { "nom": "Chayote crudo con limón", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=chayote+limon" },
+      { "nom": "Crema de chayote", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=crema+chayote" },
+      { "nom": "Chayotes gratinados", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=chayotes+gratinados" },
+      { "nom": "Chayotes rellenos", "type": "mijoté", "lienRecherche": "https://www.kiwilimon.com/buscador?q=chayotes+rellenos" }
+    ]
+  },
+  {
+    "nom": "Elote",
+    "slug": "elote",
+    "emoji": "🌽",
+    "categorie": "commun",
+    "translations": { "fr": "Maïs", "en": "Corn" },
+    "mois": [5, 6, 7, 8, 9],
+    "description": "El elote es fundamental en la cultura alimentaria mexicana, desde los esquites hasta las tortillas.",
+    "recettes": [
+      { "nom": "Esquites", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=esquites" },
+      { "nom": "Sopa de elote", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=sopa+elote" },
+      { "nom": "Elotes asados con mayonesa", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=elote+asado" },
+      { "nom": "Tamales de elote", "type": "mijoté", "lienRecherche": "https://www.kiwilimon.com/buscador?q=tamales+elote" }
+    ]
+  }
+]

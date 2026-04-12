@@ -1,0 +1,1637 @@
+[
+  {
+    "nom": "Artichaut",
+    "slug": "artichaut",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "L'artichaut est un légume originaire du bassin méditerranéen. On consomme son fond et la base de ses feuilles. Riche en fibres et antioxydants, il est excellent pour le foie.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au artichaut",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+artichaut"
+      },
+      {
+        "nom": "Velouté onctueux de artichaut",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+artichaut"
+      },
+      {
+        "nom": "Artichaut rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=artichaut+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de artichaut",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+artichaut"
+      }
+    ]
+  },
+  {
+    "nom": "Asperge",
+    "slug": "asperge",
+    "emoji": "🌱",
+    "categorie": "commun",
+    "mois": [
+      4,
+      5,
+      6
+    ],
+    "description": "L'asperge est le légume emblématique du printemps. Blanche, verte ou violette, elle est délicate et raffinée. Très riche en vitamines B9 et K.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au asperge",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+asperge"
+      },
+      {
+        "nom": "Velouté onctueux de asperge",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+asperge"
+      },
+      {
+        "nom": "Asperge rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=asperge+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de asperge",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+asperge"
+      }
+    ]
+  },
+  {
+    "nom": "Aubergine",
+    "slug": "aubergine",
+    "emoji": "🍆",
+    "categorie": "commun",
+    "mois": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "L'aubergine, star de la cuisine méditerranéenne, est charnue et savoureuse. Elle absorbe parfaitement les épices et les sauces. Excellente source de fibres.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au aubergine",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+aubergine"
+      },
+      {
+        "nom": "Velouté onctueux de aubergine",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+aubergine"
+      },
+      {
+        "nom": "Aubergine rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=aubergine+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de aubergine",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+aubergine"
+      }
+    ]
+  },
+  {
+    "nom": "Betterave",
+    "slug": "betterave",
+    "emoji": "🔴",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "description": "La betterave rouge est sucrée et terreuse à la fois. Crue râpée ou cuite, elle apporte une belle couleur aux assiettes. Riche en folates et en nitrates.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au betterave",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+betterave"
+      },
+      {
+        "nom": "Velouté onctueux de betterave",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+betterave"
+      },
+      {
+        "nom": "Betterave rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=betterave+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de betterave",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+betterave"
+      }
+    ]
+  },
+  {
+    "nom": "Brocoli",
+    "slug": "brocoli",
+    "emoji": "🥦",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "description": "Le brocoli est un légume crucifère très nutritif, disponible presque toute l'année. Riche en vitamine C, K et en composés anticancéreux. À consommer encore légèrement croquant.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au brocoli",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+brocoli"
+      },
+      {
+        "nom": "Velouté onctueux de brocoli",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+brocoli"
+      },
+      {
+        "nom": "Brocoli rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=brocoli+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de brocoli",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+brocoli"
+      }
+    ]
+  },
+  {
+    "nom": "Carotte",
+    "slug": "carotte",
+    "emoji": "🥕",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "La carotte est l'un des légumes les plus polyvalents et populaires. Disponible toute l'année, elle est riche en bêta-carotène, précurseur de la vitamine A.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au carotte",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+carotte"
+      },
+      {
+        "nom": "Velouté onctueux de carotte",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+carotte"
+      },
+      {
+        "nom": "Carotte rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carotte+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de carotte",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+carotte"
+      }
+    ]
+  },
+  {
+    "nom": "Céleri",
+    "slug": "celeri",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le céleri-rave est un légume d'hiver au goût subtil et légèrement anisé. Peu calorique et très nutritif, il se prépare cru ou cuit. Indispensable dans le pot-au-feu.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au céleri",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+c%C3%A9leri"
+      },
+      {
+        "nom": "Velouté onctueux de céleri",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+c%C3%A9leri"
+      },
+      {
+        "nom": "Céleri rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=c%C3%A9leri+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de céleri",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+c%C3%A9leri"
+      }
+    ]
+  },
+  {
+    "nom": "Champignon de Paris",
+    "slug": "champignon-de-paris",
+    "emoji": "🍄",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "Le champignon de Paris est cultivé toute l'année en France. Doux et polyvalent, il se marie avec presque tout. Faible en calories et riche en sélénium.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au champignon de paris",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+champignon%20de%20paris"
+      },
+      {
+        "nom": "Velouté onctueux de champignon de paris",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+champignon%20de%20paris"
+      },
+      {
+        "nom": "Champignon de Paris rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=champignon%20de%20paris+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de champignon de paris",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+champignon%20de%20paris"
+      }
+    ]
+  },
+  {
+    "nom": "Chou-fleur",
+    "slug": "chou-fleur",
+    "emoji": "⬜",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "description": "Le chou-fleur est un légume crucifère polyvalent. Blanc, violet ou vert, il se déguste cru, cuit à la vapeur ou rôti. Très riche en vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au chou-fleur",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+chou-fleur"
+      },
+      {
+        "nom": "Velouté onctueux de chou-fleur",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+chou-fleur"
+      },
+      {
+        "nom": "Chou-fleur rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=chou-fleur+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de chou-fleur",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+chou-fleur"
+      }
+    ]
+  },
+  {
+    "nom": "Chou blanc",
+    "slug": "chou-blanc",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le chou blanc est robuste, économique et très nutritif. Excellent cru en salade ou fermenté en choucroute. Riche en vitamine C et fibres.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au chou blanc",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+chou%20blanc"
+      },
+      {
+        "nom": "Velouté onctueux de chou blanc",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+chou%20blanc"
+      },
+      {
+        "nom": "Chou blanc rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=chou%20blanc+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de chou blanc",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+chou%20blanc"
+      }
+    ]
+  },
+  {
+    "nom": "Concombre",
+    "slug": "concombre",
+    "emoji": "🥒",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "Le concombre est rafraîchissant et hydratant, composé à 95% d'eau. Idéal en été, il apporte légèreté et fraîcheur. Très faible en calories.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au concombre",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+concombre"
+      },
+      {
+        "nom": "Velouté onctueux de concombre",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+concombre"
+      },
+      {
+        "nom": "Concombre rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=concombre+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de concombre",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+concombre"
+      }
+    ]
+  },
+  {
+    "nom": "Courgette",
+    "slug": "courgette",
+    "emoji": "🥒",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "La courgette est l'un des légumes les plus utilisés en été. Légère et délicate, elle absorbe les saveurs des autres ingrédients. Riche en potassium et vitamine B9.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au courgette",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+courgette"
+      },
+      {
+        "nom": "Velouté onctueux de courgette",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+courgette"
+      },
+      {
+        "nom": "Courgette rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=courgette+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de courgette",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+courgette"
+      }
+    ]
+  },
+  {
+    "nom": "Endive",
+    "slug": "endive",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "L'endive est le légume d'hiver par excellence. Légèrement amère, elle se mange crue en salade ou braisée. Très faible en calories et riche en inuline.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au endive",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+endive"
+      },
+      {
+        "nom": "Velouté onctueux de endive",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+endive"
+      },
+      {
+        "nom": "Endive rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=endive+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de endive",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+endive"
+      }
+    ]
+  },
+  {
+    "nom": "Épinard",
+    "slug": "epinard",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "description": "L'épinard est un légume-feuille très nutritif. Riche en fer, calcium et vitamines, il se consomme cru ou cuit. Idéal en deux saisons : printemps et automne.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au épinard",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+%C3%A9pinard"
+      },
+      {
+        "nom": "Velouté onctueux de épinard",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+%C3%A9pinard"
+      },
+      {
+        "nom": "Épinard rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=%C3%A9pinard+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de épinard",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+%C3%A9pinard"
+      }
+    ]
+  },
+  {
+    "nom": "Fenouil",
+    "slug": "fenouil",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "description": "Le fenouil a un goût anisé délicat et rafraîchissant. Croquant cru ou fondant cuit, il est excellent pour la digestion. Riche en fibres et vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au fenouil",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+fenouil"
+      },
+      {
+        "nom": "Velouté onctueux de fenouil",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+fenouil"
+      },
+      {
+        "nom": "Fenouil rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=fenouil+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de fenouil",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+fenouil"
+      }
+    ]
+  },
+  {
+    "nom": "Haricot vert",
+    "slug": "haricot-vert",
+    "emoji": "🫘",
+    "categorie": "commun",
+    "mois": [
+      7,
+      8,
+      9
+    ],
+    "description": "Le haricot vert est un incontournable de l'été. Fin et croquant, il se déguste à peine blanchi. Riche en fibres, vitamine C et acide folique.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au haricot vert",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+haricot%20vert"
+      },
+      {
+        "nom": "Velouté onctueux de haricot vert",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+haricot%20vert"
+      },
+      {
+        "nom": "Haricot vert rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=haricot%20vert+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de haricot vert",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+haricot%20vert"
+      }
+    ]
+  },
+  {
+    "nom": "Laitue",
+    "slug": "laitue",
+    "emoji": "🥬",
+    "categorie": "commun",
+    "mois": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "La laitue est la base de nombreuses salades. Fraîche et légère, elle est disponible du printemps à l'automne. Très hydratante et source de vitamine K.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au laitue",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+laitue"
+      },
+      {
+        "nom": "Velouté onctueux de laitue",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+laitue"
+      },
+      {
+        "nom": "Laitue rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=laitue+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de laitue",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+laitue"
+      }
+    ]
+  },
+  {
+    "nom": "Maïs",
+    "slug": "mais",
+    "emoji": "🌽",
+    "categorie": "commun",
+    "mois": [
+      8,
+      9,
+      10
+    ],
+    "description": "Le maïs doux est un légume estival apprécié pour sa saveur sucrée. Consommé frais en été, il est source d'énergie et de fibres. Excellent grillé à la plancha.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au maïs",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+ma%C3%AFs"
+      },
+      {
+        "nom": "Velouté onctueux de maïs",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+ma%C3%AFs"
+      },
+      {
+        "nom": "Maïs rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=ma%C3%AFs+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de maïs",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+ma%C3%AFs"
+      }
+    ]
+  },
+  {
+    "nom": "Navet",
+    "slug": "navet",
+    "emoji": "⚪",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le navet est un légume racine d'automne et d'hiver au goût légèrement piquant. Excellent dans les ragoûts et pot-au-feu. Riche en vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au navet",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+navet"
+      },
+      {
+        "nom": "Velouté onctueux de navet",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+navet"
+      },
+      {
+        "nom": "Navet rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=navet+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de navet",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+navet"
+      }
+    ]
+  },
+  {
+    "nom": "Petits pois",
+    "slug": "petits-pois",
+    "emoji": "🟢",
+    "categorie": "commun",
+    "mois": [
+      5,
+      6,
+      7
+    ],
+    "description": "Les petits pois frais sont un délice de printemps éphémère. Sucrés et tendres, ils sont bien meilleurs frais que surgelés. Riches en protéines végétales et fibres.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au petits pois",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+petits%20pois"
+      },
+      {
+        "nom": "Velouté onctueux de petits pois",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+petits%20pois"
+      },
+      {
+        "nom": "Petits pois rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=petits%20pois+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de petits pois",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+petits%20pois"
+      }
+    ]
+  },
+  {
+    "nom": "Poireau",
+    "slug": "poireau",
+    "emoji": "🌿",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "description": "Le poireau est l'asperge du pauvre, dit-on. Doux et fondant, il est indispensable en hiver. Riche en flavonoïdes et vitamines K et B9.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au poireau",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+poireau"
+      },
+      {
+        "nom": "Velouté onctueux de poireau",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+poireau"
+      },
+      {
+        "nom": "Poireau rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poireau+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de poireau",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+poireau"
+      }
+    ]
+  },
+  {
+    "nom": "Poivron",
+    "slug": "poivron",
+    "emoji": "🫑",
+    "categorie": "commun",
+    "mois": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "Le poivron est un légume estival coloré et doux. Rouge, jaune ou vert, il apporte vitamines et saveur à tous les plats. Très riche en vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au poivron",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+poivron"
+      },
+      {
+        "nom": "Velouté onctueux de poivron",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+poivron"
+      },
+      {
+        "nom": "Poivron rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poivron+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de poivron",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+poivron"
+      }
+    ]
+  },
+  {
+    "nom": "Pomme de terre",
+    "slug": "pomme-de-terre",
+    "emoji": "🥔",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "La pomme de terre est le légume le plus consommé en France. Polyvalente et nourrissante, elle se prépare de mille façons. Source d'amidon, potassium et vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au pomme de terre",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+pomme%20de%20terre"
+      },
+      {
+        "nom": "Velouté onctueux de pomme de terre",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+pomme%20de%20terre"
+      },
+      {
+        "nom": "Pomme de terre rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=pomme%20de%20terre+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de pomme de terre",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+pomme%20de%20terre"
+      }
+    ]
+  },
+  {
+    "nom": "Radis",
+    "slug": "radis",
+    "emoji": "🔴",
+    "categorie": "commun",
+    "mois": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "Le radis est un légume croquant et piquant, symbole de l'apéritif à la française. Très rapide à faire pousser et peu calorique. Riche en vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au radis",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+radis"
+      },
+      {
+        "nom": "Velouté onctueux de radis",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+radis"
+      },
+      {
+        "nom": "Radis rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=radis+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de radis",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+radis"
+      }
+    ]
+  },
+  {
+    "nom": "Tomate",
+    "slug": "tomate",
+    "emoji": "🍅",
+    "categorie": "commun",
+    "mois": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "La tomate est la star de l'été. Rouge, jaune, verte, cerise ou ancienne, elle est délicieuse crue ou cuite. Très riche en lycopène, un puissant antioxydant.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au tomate",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+tomate"
+      },
+      {
+        "nom": "Velouté onctueux de tomate",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+tomate"
+      },
+      {
+        "nom": "Tomate rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tomate+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de tomate",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+tomate"
+      }
+    ]
+  },
+  {
+    "nom": "Ail",
+    "slug": "ail",
+    "emoji": "🧄",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "L'ail est un condiment incontournable de la cuisine française. Récolté en été, il se conserve de longs mois. Reconnu pour ses propriétés antibactériennes et cardiovasculaires.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au ail",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+ail"
+      },
+      {
+        "nom": "Velouté onctueux de ail",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+ail"
+      },
+      {
+        "nom": "Ail rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=ail+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de ail",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+ail"
+      }
+    ]
+  },
+  {
+    "nom": "Oignon",
+    "slug": "oignon",
+    "emoji": "🧅",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "L'oignon est la base de presque toute la cuisine. Blanc, jaune ou rouge, cru ou cuit, il est indispensable. Riche en quercétine et composés soufrés bénéfiques.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au oignon",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+oignon"
+      },
+      {
+        "nom": "Velouté onctueux de oignon",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+oignon"
+      },
+      {
+        "nom": "Oignon rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=oignon+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de oignon",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+oignon"
+      }
+    ]
+  },
+  {
+    "nom": "Échalote",
+    "slug": "echalote",
+    "emoji": "🧅",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "L'échalote est plus fine et délicate que l'oignon. Incontournable dans la cuisine française, elle parfume les vinaigrettes et les sauces. Très riche en antioxydants.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au échalote",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+%C3%A9chalote"
+      },
+      {
+        "nom": "Velouté onctueux de échalote",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+%C3%A9chalote"
+      },
+      {
+        "nom": "Échalote rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=%C3%A9chalote+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de échalote",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+%C3%A9chalote"
+      }
+    ]
+  },
+  {
+    "nom": "Potimarron",
+    "slug": "potimarron",
+    "emoji": "🎃",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "Le potimarron a un goût de châtaigne unique. Sa peau se mange, ce qui en fait un légume pratique. Très riche en bêta-carotène et vitamines.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au potimarron",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+potimarron"
+      },
+      {
+        "nom": "Velouté onctueux de potimarron",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+potimarron"
+      },
+      {
+        "nom": "Potimarron rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=potimarron+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de potimarron",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+potimarron"
+      }
+    ]
+  },
+  {
+    "nom": "Courge butternut",
+    "slug": "courge-butternut",
+    "emoji": "🧡",
+    "categorie": "commun",
+    "mois": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "La courge butternut est douce et crémeuse, parfaite pour les veloutés. Sa chair orangée est très riche en bêta-carotène. Elle se conserve plusieurs mois.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au courge butternut",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+courge%20butternut"
+      },
+      {
+        "nom": "Velouté onctueux de courge butternut",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+courge%20butternut"
+      },
+      {
+        "nom": "Courge butternut rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=courge%20butternut+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de courge butternut",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+courge%20butternut"
+      }
+    ]
+  },
+  {
+    "nom": "Panais",
+    "slug": "panais",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le panais ressemble à une carotte blanche avec un goût doux et sucré. Redécouvert ces dernières années, il était pourtant courant au Moyen-Âge. Excellent rôti.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au panais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+panais"
+      },
+      {
+        "nom": "Velouté onctueux de panais",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+panais"
+      },
+      {
+        "nom": "Panais rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=panais+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de panais",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+panais"
+      }
+    ]
+  },
+  {
+    "nom": "Topinambour",
+    "slug": "topinambour",
+    "emoji": "🟤",
+    "categorie": "rare",
+    "mois": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le topinambour, aussi appelé artichaut de Jérusalem, a un goût subtil entre artichaut et noisette. Très riche en inuline, excellent pour le microbiote. À redécouvrir !",
+    "recettes": [
+      {
+        "nom": "Salade croquante au topinambour",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+topinambour"
+      },
+      {
+        "nom": "Velouté onctueux de topinambour",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+topinambour"
+      },
+      {
+        "nom": "Topinambour rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=topinambour+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de topinambour",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+topinambour"
+      }
+    ]
+  },
+  {
+    "nom": "Rutabaga",
+    "slug": "rutabaga",
+    "emoji": "🟡",
+    "categorie": "rare",
+    "mois": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "description": "Le rutabaga est un croisement entre le chou et le navet. Robuste et savoureux, il était très consommé pendant la Seconde Guerre mondiale. Revient en force aujourd'hui.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au rutabaga",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+rutabaga"
+      },
+      {
+        "nom": "Velouté onctueux de rutabaga",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+rutabaga"
+      },
+      {
+        "nom": "Rutabaga rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=rutabaga+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de rutabaga",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+rutabaga"
+      }
+    ]
+  },
+  {
+    "nom": "Mâche",
+    "slug": "mache",
+    "emoji": "🥬",
+    "categorie": "rare",
+    "mois": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "La mâche est une salade d'hiver aux petites feuilles veloutées et douces. Très riche en oméga-3 et vitamine C, elle est précieuse en période hivernale.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au mâche",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+m%C3%A2che"
+      },
+      {
+        "nom": "Velouté onctueux de mâche",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+m%C3%A2che"
+      },
+      {
+        "nom": "Mâche rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=m%C3%A2che+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de mâche",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+m%C3%A2che"
+      }
+    ]
+  },
+  {
+    "nom": "Roquette",
+    "slug": "roquette",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "La roquette a un goût peppery et légèrement amer très apprécié en Italie. Riche en nitrates et vitamines K, C et A. Pousse facilement au jardin.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au roquette",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+roquette"
+      },
+      {
+        "nom": "Velouté onctueux de roquette",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+roquette"
+      },
+      {
+        "nom": "Roquette rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=roquette+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de roquette",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+roquette"
+      }
+    ]
+  },
+  {
+    "nom": "Blette",
+    "slug": "blette",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "La blette, aussi appelée bette ou poirée, a des côtes blanches ou colorées et des feuilles vertes. Douce et légèrement terreuse. Riche en magnésium et vitamines.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au blette",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+blette"
+      },
+      {
+        "nom": "Velouté onctueux de blette",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+blette"
+      },
+      {
+        "nom": "Blette rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=blette+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de blette",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+blette"
+      }
+    ]
+  },
+  {
+    "nom": "Chou de Bruxelles",
+    "slug": "chou-de-bruxelles",
+    "emoji": "🥦",
+    "categorie": "rare",
+    "mois": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "description": "Le chou de Bruxelles est souvent mal-aimé mais délicieux bien préparé. Rôtis, ils deviennent croustillants et savoureux. Très riche en vitamine C et K.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au chou de bruxelles",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+chou%20de%20bruxelles"
+      },
+      {
+        "nom": "Velouté onctueux de chou de bruxelles",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+chou%20de%20bruxelles"
+      },
+      {
+        "nom": "Chou de Bruxelles rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=chou%20de%20bruxelles+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de chou de bruxelles",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+chou%20de%20bruxelles"
+      }
+    ]
+  },
+  {
+    "nom": "Salsifis",
+    "slug": "salsifis",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le salsifis est un légume racine oublié au goût délicat, entre artichaut et asperge. Riche en inuline et potassium. Un légume à redécouvrir absolument.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au salsifis",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+salsifis"
+      },
+      {
+        "nom": "Velouté onctueux de salsifis",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+salsifis"
+      },
+      {
+        "nom": "Salsifis rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salsifis+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de salsifis",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+salsifis"
+      }
+    ]
+  },
+  {
+    "nom": "Crosne",
+    "slug": "crosne",
+    "emoji": "🟤",
+    "categorie": "rare",
+    "mois": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "description": "Le crosne est un petit tubercule en spirale d'origine japonaise. Son goût rappelle l'artichaut et le salsifis. Rare et précieux, il fond dans la bouche.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au crosne",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+crosne"
+      },
+      {
+        "nom": "Velouté onctueux de crosne",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+crosne"
+      },
+      {
+        "nom": "Crosne rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=crosne+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de crosne",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+crosne"
+      }
+    ]
+  },
+  {
+    "nom": "Pourpier",
+    "slug": "pourpier",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [
+      6,
+      7,
+      8
+    ],
+    "description": "Le pourpier est une plante sauvage et cultivée très riche en oméga-3. Croquant et légèrement acide, il est délicieux en salade d'été. Utilisé depuis l'Antiquité.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au pourpier",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+pourpier"
+      },
+      {
+        "nom": "Velouté onctueux de pourpier",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+pourpier"
+      },
+      {
+        "nom": "Pourpier rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=pourpier+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de pourpier",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+pourpier"
+      }
+    ]
+  },
+  {
+    "nom": "Chou-rave",
+    "slug": "chou-rave",
+    "emoji": "🟢",
+    "categorie": "rare",
+    "mois": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "Le chou-rave ressemble à un alien végétal avec sa forme sphérique. Son goût rappelle le radis doux et le brocoli. Excellent cru en lamelles ou cuit.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au chou-rave",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+chou-rave"
+      },
+      {
+        "nom": "Velouté onctueux de chou-rave",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+chou-rave"
+      },
+      {
+        "nom": "Chou-rave rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=chou-rave+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de chou-rave",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+chou-rave"
+      }
+    ]
+  },
+  {
+    "nom": "Potiron",
+    "slug": "potiron",
+    "emoji": "🎃",
+    "categorie": "rare",
+    "mois": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "Le potiron est la plus grande des courges. Sa chair orangée est douce et sucrée, parfaite pour les soupes et gâteaux. Riche en bêta-carotène et vitamine A.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au potiron",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+potiron"
+      },
+      {
+        "nom": "Velouté onctueux de potiron",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+potiron"
+      },
+      {
+        "nom": "Potiron rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=potiron+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de potiron",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+potiron"
+      }
+    ]
+  },
+  {
+    "nom": "Pak choi",
+    "slug": "pak-choi",
+    "emoji": "🥬",
+    "categorie": "rare",
+    "mois": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "description": "Le pak choi est un chou chinois à feuilles vertes et côtes blanches. Doux et légèrement croquant, il est délicieux sauté au wok. Très riche en calcium et vitamine C.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au pak choi",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+pak%20choi"
+      },
+      {
+        "nom": "Velouté onctueux de pak choi",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+pak%20choi"
+      },
+      {
+        "nom": "Pak choi rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=pak%20choi+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de pak choi",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+pak%20choi"
+      }
+    ]
+  },
+  {
+    "nom": "Cresson",
+    "slug": "cresson",
+    "emoji": "🌿",
+    "categorie": "rare",
+    "mois": [
+      9,
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "description": "Le cresson de fontaine pousse dans les ruisseaux d'eau claire. Son goût poivré et légèrement âcre est unique. Champion toutes catégories en vitamines C et K.",
+    "recettes": [
+      {
+        "nom": "Salade croquante au cresson",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+cresson"
+      },
+      {
+        "nom": "Velouté onctueux de cresson",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+cresson"
+      },
+      {
+        "nom": "Cresson rôti(e)s aux épices",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=cresson+roti+four"
+      },
+      {
+        "nom": "Poêlée campagnarde de cresson",
+        "type": "mijoté",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+cresson"
+      }
+    ]
+  }
+]

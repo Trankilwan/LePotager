@@ -1,21 +1,29 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Leaf, CalendarDays, LayoutGrid, Search } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { Leaf, CalendarDays, LayoutGrid, Search, LogIn, LogOut, UserPlus } from "lucide-react";
 import clsx from "clsx";
-import { SAISONS } from "@/lib/legumes";
+import { SAISONS } from "@/lib/produits";
 import type { Saison } from "@/lib/types";
 import { useSearch } from "@/components/search/SearchContext";
+import { useUser } from "@/lib/UserContext";
 
 const saisonOrder: Saison[] = ["printemps", "ete", "automne", "hiver"];
 
 export default function Sidebar() {
   const pathname = usePathname();
+  const router = useRouter();
   const { open } = useSearch();
+  const { user, loading: userLoading, logout } = useUser();
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
+
+  const handleLogout = async () => {
+    await logout();
+    router.push("/");
+  };
 
   return (
     <aside
@@ -54,7 +62,7 @@ export default function Sidebar() {
         <div>
           <NavLink href="/" active={isActive("/") && pathname === "/"}>
             <span className="text-lg">🌿</span>
-            <span>Aujourd'hui</span>
+            <span>Aujourd&apos;hui</span>
           </NavLink>
         </div>
 
@@ -87,19 +95,84 @@ export default function Sidebar() {
               <LayoutGrid size={16} className="shrink-0" />
               <span>Tous les légumes</span>
             </NavLink>
-            <NavLink href="/calendrier" active={isActive("/calendrier")}>
-              <CalendarDays size={16} className="shrink-0" />
-              <span>Calendrier</span>
+          </div>
+        </div>
+
+        {/* Fruits */}
+        <div>
+          <SectionTitle>Fruits</SectionTitle>
+          <div className="space-y-1 mt-2">
+            <NavLink href="/fruits" active={isActive("/fruits")}>
+              <LayoutGrid size={16} className="shrink-0" />
+              <span>Tous les fruits</span>
             </NavLink>
           </div>
         </div>
+
+        {/* Champignons */}
+        <div>
+          <SectionTitle>Champignons</SectionTitle>
+          <div className="space-y-1 mt-2">
+            <NavLink href="/champignons" active={isActive("/champignons")}>
+              <LayoutGrid size={16} className="shrink-0" />
+              <span>Tous les champignons</span>
+            </NavLink>
+          </div>
+        </div>
+
+        <div className="pt-2">
+          <NavLink href="/calendrier" active={isActive("/calendrier")}>
+            <CalendarDays size={16} className="shrink-0" />
+            <span>Calendrier</span>
+          </NavLink>
+        </div>
       </nav>
 
-      {/* Footer */}
-      <div className="px-5 py-4 border-t border-stone-700/50">
-        <p className="text-xs text-stone-500 text-center">
-          🇫🇷 Saisonnalité France
-        </p>
+      {/* Section Compte */}
+      <div className="px-3 py-4 border-t border-stone-700/50">
+        <SectionTitle>Mon compte</SectionTitle>
+        <div className="mt-2 space-y-1">
+          {userLoading ? (
+            <div className="px-3 py-2 text-xs text-stone-500">Chargement...</div>
+          ) : user ? (
+            <>
+              {/* Utilisateur connecté */}
+              <Link
+                href="/profil"
+                className={clsx(
+                  "flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all duration-150",
+                  isActive("/profil")
+                    ? "bg-stone-700/80 text-white"
+                    : "text-stone-300 hover:bg-stone-800 hover:text-stone-100"
+                )}
+              >
+                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-green-400 to-emerald-600 flex items-center justify-center text-white text-xs font-bold shrink-0">
+                  {user.username.charAt(0).toUpperCase()}
+                </div>
+                <span className="truncate">{user.username}</span>
+              </Link>
+              <button
+                onClick={handleLogout}
+                className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-stone-500 hover:bg-stone-800 hover:text-red-400 transition-all duration-150"
+              >
+                <LogOut size={15} className="shrink-0" />
+                <span>Déconnexion</span>
+              </button>
+            </>
+          ) : (
+            <>
+              {/* Non connecté */}
+              <NavLink href="/auth/login" active={isActive("/auth/login")}>
+                <LogIn size={15} className="shrink-0" />
+                <span>Se connecter</span>
+              </NavLink>
+              <NavLink href="/auth/register" active={isActive("/auth/register")}>
+                <UserPlus size={15} className="shrink-0" />
+                <span>S&apos;inscrire</span>
+              </NavLink>
+            </>
+          )}
+        </div>
       </div>
     </aside>
   );

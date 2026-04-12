@@ -1,0 +1,86 @@
+[
+  {
+    "nom": "Champignon de Paris",
+    "slug": "champignon-de-paris",
+    "emoji": "🍄",
+    "categorie": "commun",
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "Le champignon le plus consommé en France, disponible et cultivé toute l'année.",
+    "recettes": [
+      { "nom": "Salade de champignons de Paris", "type": "cru", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+champignon+paris+cru" },
+      { "nom": "Velouté aux champignons", "type": "soupe", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+champignon+paris" },
+      { "nom": "Champignons farcis au four", "type": "rôti", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=champignon+farci+four" },
+      { "nom": "Poêlée forestière persillée", "type": "mijoté", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poelee+champignon+paris" }
+    ]
+  },
+  {
+    "nom": "Cèpe",
+    "slug": "cepe",
+    "emoji": "🍄",
+    "categorie": "rare",
+    "mois": [8, 9, 10, 11],
+    "description": "Roi des forêts d'automne, le cèpe se distingue par sa chair ferme et son goût de noisette.",
+    "recettes": [
+      { "nom": "Carpaccio de cèpes", "type": "cru", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+cepes" },
+      { "nom": "Crème de cèpes", "type": "soupe", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=creme+cepes" },
+      { "nom": "Cèpes rôtis entiers", "type": "rôti", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=cepes+rotis+four" },
+      { "nom": "Omelette aux cèpes poêlés", "type": "mijoté", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=omelette+cepes" }
+    ]
+  },
+  {
+    "nom": "Girolle",
+    "slug": "girolle",
+    "emoji": "🍄‍🟫",
+    "categorie": "rare",
+    "mois": [6, 7, 8, 9, 10],
+    "description": "Jolie trompette jaune d'or au léger parfum de sous-bois et d'abricot.",
+    "recettes": [
+      { "nom": "Salade tiède aux girolles", "type": "cru", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+girolles" },
+      { "nom": "Velouté de girolles fraîches", "type": "soupe", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+girolles" },
+      { "nom": "Girolles rôties au beurre", "type": "rôti", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=girolles+roties" },
+      { "nom": "Risotto crémeux aux girolles", "type": "mijoté", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=risotto+girolles" }
+    ]
+  },
+  {
+    "nom": "Morille",
+    "slug": "morille",
+    "emoji": "🍄",
+    "categorie": "rare",
+    "mois": [3, 4, 5],
+    "description": "Champignon d'excellence printanier (attention : toxique cru, toujours le cuire).",
+    "recettes": [
+      { "nom": "Morilles crues (Attention : Toxique cru ! Cuisson obligatoire)", "type": "autre", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=cuisson+morilles" },
+      { "nom": "Velouté de morilles", "type": "soupe", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=veloute+morilles" },
+      { "nom": "Morilles au four", "type": "rôti", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=morilles+four" },
+      { "nom": "Poulet au vin jaune et morilles", "type": "mijoté", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poulet+vin+jaune+morilles" }
+    ]
+  },
+  {
+    "nom": "Pleurote",
+    "slug": "pleurote",
+    "emoji": "🍄",
+    "categorie": "commun",
+    "mois": [9, 10, 11, 12, 1, 2],
+    "description": "Un champignon délicat poussant sur le bois mort, excellent poêlé.",
+    "recettes": [
+      { "nom": "Salade de pleurotes marinés", "type": "cru", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=salade+pleurotes" },
+      { "nom": "Soupe aux pleurotes", "type": "soupe", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+pleurotes" },
+      { "nom": "Pleurotes rôtis à l'ail", "type": "rôti", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=pleurotes+rotis" },
+      { "nom": "Fricassée de pleurotes", "type": "mijoté", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=fricassee+pleurotes" }
+    ]
+  },
+  {
+    "nom": "Trompette de la mort",
+    "slug": "trompette-de-la-mort",
+    "emoji": "🍄‍🟫",
+    "categorie": "rare",
+    "mois": [9, 10, 11],
+    "description": "Aussi appelée corne d'abondance, c'est un champignon noir au parfum puissant.",
+    "recettes": [
+      { "nom": "Beurre aux trompettes de la mort", "type": "cru", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=beurre+trompettes+de+la+mort" },
+      { "nom": "Consommé aux trompettes", "type": "soupe", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=consomme+trompettes+de+la+mort" },
+      { "nom": "Trompettes rôties", "type": "rôti", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=trompettes+de+la+mort+four" },
+      { "nom": "Sauce forestière sombre", "type": "mijoté", "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=sauce+trompettes+de+la+mort" }
+    ]
+  }
+]

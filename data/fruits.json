@@ -1,0 +1,463 @@
+[
+  {
+    "nom": "Fraise",
+    "slug": "fraise",
+    "emoji": "🍓",
+    "categorie": "commun",
+    "mois": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "description": "Un fruit rouge juteux très apprécié au printemps et en été.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de fraise frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+fraise"
+      },
+      {
+        "nom": "Soupe froide de fraise",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+fraise"
+      },
+      {
+        "nom": "Fraise rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=fraise+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux fraises",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+fraise"
+      }
+    ]
+  },
+  {
+    "nom": "Pomme",
+    "slug": "pomme",
+    "emoji": "🍎",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "Le fruit le plus consommé en France, disponible presque toute l'année.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de pomme frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+pomme"
+      },
+      {
+        "nom": "Soupe froide de pomme",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+pomme"
+      },
+      {
+        "nom": "Pomme rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=pomme+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux pommes",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+pomme"
+      }
+    ]
+  },
+  {
+    "nom": "Poire",
+    "slug": "poire",
+    "emoji": "🍐",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "description": "Fruit fondant riche en eau.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de poire frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+poire"
+      },
+      {
+        "nom": "Soupe froide de poire",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+poire"
+      },
+      {
+        "nom": "Poire rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=poire+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux poires",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+poire"
+      }
+    ]
+  },
+  {
+    "nom": "Cerise",
+    "slug": "cerise",
+    "emoji": "🍒",
+    "categorie": "commun",
+    "mois": [
+      5,
+      6,
+      7
+    ],
+    "description": "Petit fruit rouge sucré qui annonce les beaux jours.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de cerise frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+cerise"
+      },
+      {
+        "nom": "Soupe froide de cerise",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+cerise"
+      },
+      {
+        "nom": "Cerise rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=cerise+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux cerises",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+cerise"
+      }
+    ]
+  },
+  {
+    "nom": "Raisin",
+    "slug": "raisin",
+    "emoji": "🍇",
+    "categorie": "commun",
+    "mois": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "description": "Le fruit de la vigne par excellence, star de l'automne.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de raisin frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+raisin"
+      },
+      {
+        "nom": "Soupe froide de raisin",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+raisin"
+      },
+      {
+        "nom": "Raisin rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=raisin+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux raisins",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+raisin"
+      }
+    ]
+  },
+  {
+    "nom": "Pêche",
+    "slug": "peche",
+    "emoji": "🍑",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "Fruit d'été doux et parfumé.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de pêche frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+p%C3%AAche"
+      },
+      {
+        "nom": "Soupe froide de pêche",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+p%C3%AAche"
+      },
+      {
+        "nom": "Pêche rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=p%C3%AAche+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux pêches",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+p%C3%AAche"
+      }
+    ]
+  },
+  {
+    "nom": "Melon",
+    "slug": "melon",
+    "emoji": "🍈",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "Bien qu'il appartienne botaniquement aux légumes, il est consommé comme un fruit estival.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de melon frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+melon"
+      },
+      {
+        "nom": "Soupe froide de melon",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+melon"
+      },
+      {
+        "nom": "Melon rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=melon+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux melons",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+melon"
+      }
+    ]
+  },
+  {
+    "nom": "Pastèque",
+    "slug": "pasteque",
+    "emoji": "🍉",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "description": "Le fruit roi de la canicule, gorgé d'eau.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de pastèque frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+past%C3%A8que"
+      },
+      {
+        "nom": "Soupe froide de pastèque",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+past%C3%A8que"
+      },
+      {
+        "nom": "Pastèque rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=past%C3%A8que+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux pastèques",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+past%C3%A8que"
+      }
+    ]
+  },
+  {
+    "nom": "Abricot",
+    "slug": "abricot",
+    "emoji": "🍑",
+    "categorie": "commun",
+    "mois": [
+      6,
+      7,
+      8
+    ],
+    "description": "Fruit du soleil, riche en bêtacarotène.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de abricot frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+abricot"
+      },
+      {
+        "nom": "Soupe froide de abricot",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+abricot"
+      },
+      {
+        "nom": "Abricot rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=abricot+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux abricots",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+abricot"
+      }
+    ]
+  },
+  {
+    "nom": "Mirabelle",
+    "slug": "mirabelle",
+    "emoji": "🟡",
+    "categorie": "rare",
+    "mois": [
+      8,
+      9
+    ],
+    "description": "Petite prune jaune très parfumée, spécialité de la Lorraine.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de mirabelle frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+mirabelle"
+      },
+      {
+        "nom": "Soupe froide de mirabelle",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+mirabelle"
+      },
+      {
+        "nom": "Mirabelle rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=mirabelle+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux mirabelles",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+mirabelle"
+      }
+    ]
+  },
+  {
+    "nom": "Coing",
+    "slug": "coing",
+    "emoji": "🍐",
+    "categorie": "rare",
+    "mois": [
+      9,
+      10,
+      11
+    ],
+    "description": "Fruit d'automne ancien qui se consomme cuit.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de coing frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+coing"
+      },
+      {
+        "nom": "Soupe froide de coing",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+coing"
+      },
+      {
+        "nom": "Coing rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=coing+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux coings",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+coing"
+      }
+    ]
+  },
+  {
+    "nom": "Clémentine",
+    "slug": "clementine",
+    "emoji": "🍊",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      11,
+      12
+    ],
+    "description": "Agrume emblématique de l'hiver en France (Corse).",
+    "recettes": [
+      {
+        "nom": "Carpaccio de clémentine frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+cl%C3%A9mentine"
+      },
+      {
+        "nom": "Soupe froide de clémentine",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+cl%C3%A9mentine"
+      },
+      {
+        "nom": "Clémentine rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=cl%C3%A9mentine+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux clémentines",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+cl%C3%A9mentine"
+      }
+    ]
+  },
+  {
+    "nom": "Kiwi",
+    "slug": "kiwi",
+    "emoji": "🥝",
+    "categorie": "commun",
+    "mois": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "description": "Fruit cultivé en France (Adour) qui regorge de vitamine C en hiver.",
+    "recettes": [
+      {
+        "nom": "Carpaccio de kiwi frais",
+        "type": "cru",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=carpaccio+kiwi"
+      },
+      {
+        "nom": "Soupe froide de kiwi",
+        "type": "soupe",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=soupe+froide+kiwi"
+      },
+      {
+        "nom": "Kiwi rôti(e) au miel",
+        "type": "rôti",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=kiwi+miel+roti"
+      },
+      {
+        "nom": "Tarte généreuse aux kiwis",
+        "type": "dessert",
+        "lienRecherche": "https://www.marmiton.org/recettes/recherche.aspx?aqt=tarte+kiwi"
+      }
+    ]
+  }
+]

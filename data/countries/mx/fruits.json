@@ -1,0 +1,62 @@
+[
+  {
+    "nom": "Mango",
+    "slug": "mango",
+    "emoji": "🥭",
+    "categorie": "commun",
+    "translations": { "fr": "Mangue", "en": "Mango" },
+    "mois": [3, 4, 5, 6, 7, 8],
+    "description": "México es uno de los mayores productores de mango del mundo. El mango Ataulfo es el más famoso.",
+    "recettes": [
+      { "nom": "Mango con chile y limón", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=mango+chile+limon" },
+      { "nom": "Agua de mango", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=agua+de+mango" },
+      { "nom": "Mango flameado", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=mango+flameado" },
+      { "nom": "Mousse de mango", "type": "dessert", "lienRecherche": "https://www.kiwilimon.com/buscador?q=mousse+mango" }
+    ]
+  },
+  {
+    "nom": "Papaya",
+    "slug": "papaya",
+    "emoji": "🍈",
+    "categorie": "commun",
+    "translations": { "fr": "Papaye", "en": "Papaya" },
+    "mois": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "description": "La papaya se cultiva todo el año en las regiones tropicales de México.",
+    "recettes": [
+      { "nom": "Papaya fresca con limón", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=papaya+fresca" },
+      { "nom": "Licuado de papaya", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=licuado+papaya" },
+      { "nom": "Papaya horneada", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=papaya+horneada" },
+      { "nom": "Dulce de papaya", "type": "dessert", "lienRecherche": "https://www.kiwilimon.com/buscador?q=dulce+papaya" }
+    ]
+  },
+  {
+    "nom": "Guayaba",
+    "slug": "guayaba",
+    "emoji": "🍐",
+    "categorie": "commun",
+    "translations": { "fr": "Goyave", "en": "Guava" },
+    "mois": [10, 11, 12, 1, 2],
+    "description": "La guayaba es una fruta tropical muy popular en México, especialmente para preparar ates y ponches.",
+    "recettes": [
+      { "nom": "Guayaba fresca", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=guayaba+fresca" },
+      { "nom": "Ponche de guayaba", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=ponche+guayaba" },
+      { "nom": "Guayabas al horno", "type": "rôti", "lienRecherche": "https://www.kiwilimon.com/buscador?q=guayabas+horno" },
+      { "nom": "Ate de guayaba", "type": "dessert", "lienRecherche": "https://www.kiwilimon.com/buscador?q=ate+guayaba" }
+    ]
+  },
+  {
+    "nom": "Tuna (fruta)",
+    "slug": "tuna",
+    "emoji": "🌵",
+    "categorie": "commun",
+    "translations": { "fr": "Figue de Barbarie", "en": "Prickly Pear" },
+    "mois": [7, 8, 9, 10],
+    "description": "La tuna es el fruto del nopal, una fruta emblemática de México con sabor dulce y refrescante.",
+    "recettes": [
+      { "nom": "Tuna pelada fresca", "type": "cru", "lienRecherche": "https://www.kiwilimon.com/buscador?q=tuna+fruta+fresca" },
+      { "nom": "Agua de tuna", "type": "soupe", "lienRecherche": "https://www.kiwilimon.com/buscador?q=agua+de+tuna" },
+      { "nom": "Nieve de tuna", "type": "dessert", "lienRecherche": "https://www.kiwilimon.com/buscador?q=nieve+de+tuna" },
+      { "nom": "Mermelada de tuna", "type": "autre", "lienRecherche": "https://www.kiwilimon.com/buscador?q=mermelada+tuna" }
+    ]
+  }
+]

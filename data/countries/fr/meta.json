@@ -1,0 +1,8 @@
+{
+  "code": "fr",
+  "name": "France",
+  "flag": "🇫🇷",
+  "defaultLocale": "fr",
+  "hemisphere": "nord",
+  "recipeSearchUrl": "https://www.marmiton.org/recettes/recherche.aspx?aqt="
+}

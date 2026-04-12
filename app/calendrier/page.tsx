@@ -1,10 +1,12 @@
 import Link from "next/link";
-import { legumes, MOIS_LABELS, SAISONS, getSaisonDuMois } from "@/lib/legumes";
+import { produits, MOIS_LABELS, SAISONS, getSaisonDuMois } from "@/lib/produits";
 
 export default function CalendrierPage() {
   const moisActuel = new Date().getMonth() + 1;
 
-  const legumesTries = [...legumes].sort((a, b) => {
+  const typeOrder = { legume: 1, fruit: 2, champignon: 3 };
+  const produitsTries = [...produits].sort((a, b) => {
+    if (a.type !== b.type) return typeOrder[a.type] - typeOrder[b.type];
     if (a.categorie !== b.categorie) return a.categorie === "commun" ? -1 : 1;
     return b.mois.length - a.mois.length;
   });
@@ -18,7 +20,7 @@ export default function CalendrierPage() {
             📅 Calendrier des saisons
           </h1>
           <p className="text-stone-400 text-sm md:text-base">
-            Tous les légumes, mois par mois — France
+            Tous les fruits et légumes, mois par mois — France
           </p>
         </div>
         <div className="absolute right-0 top-0 w-48 h-48 rounded-full opacity-5 bg-white translate-x-16 -translate-y-16" />
@@ -52,7 +54,7 @@ export default function CalendrierPage() {
           <div className="min-w-[520px]">
             {/* En-tête mois */}
             <div className="flex items-center mb-1">
-              <div className="w-28 md:w-32 shrink-0" />
+              <div className="w-32 shrink-0" />
               {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((m) => {
                 const isCurrentMonth = m === moisActuel;
                 return (
@@ -68,16 +70,41 @@ export default function CalendrierPage() {
               })}
             </div>
 
-            {legumesTries.map((legume, idx) => {
-              const prevLegume = legumesTries[idx - 1];
-              const showSeparator =
+            {produitsTries.map((produit, idx) => {
+              const prevProduit = produitsTries[idx - 1];
+              
+              const isFirstFruit = produit.type === "fruit" && prevProduit?.type === "legume";
+              const isFirstChampignon = produit.type === "champignon" && prevProduit?.type !== "champignon";
+              const showCatSeparator =
                 idx > 0 &&
-                legume.categorie === "rare" &&
-                prevLegume?.categorie === "commun";
+                produit.type === prevProduit?.type &&
+                produit.categorie === "rare" &&
+                prevProduit?.categorie === "commun";
 
               return (
-                <div key={legume.slug}>
-                  {showSeparator && (
+                <div key={produit.slug}>
+                  {isFirstFruit && (
+                     <div className="flex items-center gap-3 mt-8 mb-4">
+                       <h2 className="text-xl font-bold text-stone-800">🍎 Fruits</h2>
+                       <div className="flex-1 border-t border-stone-200" />
+                     </div>
+                  )}
+
+                  {isFirstChampignon && (
+                     <div className="flex items-center gap-3 mt-8 mb-4">
+                       <h2 className="text-xl font-bold text-stone-800">🍄 Champignons</h2>
+                       <div className="flex-1 border-t border-stone-200" />
+                     </div>
+                  )}
+
+                  {idx === 0 && produit.type === "legume" && (
+                    <div className="flex items-center gap-3 mt-2 mb-4">
+                      <h2 className="text-xl font-bold text-stone-800">🥦 Légumes</h2>
+                      <div className="flex-1 border-t border-stone-200" />
+                    </div>
+                  )}
+
+                  {showCatSeparator && (
                     <div className="flex items-center gap-3 my-3">
                       <div className="flex-1 border-t border-stone-200" />
                       <span className="text-xs font-semibold px-2.5 py-1 bg-violet-50 text-violet-600 rounded-full border border-violet-100 whitespace-nowrap">
@@ -88,20 +115,20 @@ export default function CalendrierPage() {
                   )}
 
                   <div className="flex items-center mb-0.5 group">
-                    {/* Nom légume */}
+                    {/* Nom produit */}
                     <Link
-                      href={`/legumes/${legume.slug}`}
-                      className="w-28 md:w-32 shrink-0 flex items-center gap-1 md:gap-1.5 pr-1 md:pr-2 hover:opacity-70 transition-opacity"
+                      href={`/${produit.type}s/${produit.slug}`}
+                      className="w-32 shrink-0 flex items-center gap-1 md:gap-1.5 pr-1 md:pr-2 hover:opacity-70 transition-opacity"
                     >
-                      <span className="text-sm md:text-base">{legume.emoji}</span>
+                      <span className="text-sm md:text-base">{produit.emoji}</span>
                       <span className="text-xs font-medium text-stone-700 truncate">
-                        {legume.nom}
+                        {produit.nom}
                       </span>
                     </Link>
 
                     {/* Cellules mois */}
                     {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((m) => {
-                      const dispo = legume.mois.includes(m);
+                      const dispo = produit.mois.includes(m);
                       const saison = getSaisonDuMois(m);
                       const cfg = SAISONS[saison];
                       const isCurrentMonth = m === moisActuel;
@@ -119,8 +146,8 @@ export default function CalendrierPage() {
                           }
                           title={
                             dispo
-                              ? `${legume.nom} — ${MOIS_LABELS[m]}`
-                              : `${legume.nom} — hors saison en ${MOIS_LABELS[m]}`
+                              ? `${produit.nom} — ${MOIS_LABELS[m]}`
+                              : `${produit.nom} — hors saison en ${MOIS_LABELS[m]}`
                           }
                         />
                       );

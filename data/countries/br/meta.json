@@ -1,0 +1,8 @@
+{
+  "code": "br",
+  "name": "Brasil",
+  "flag": "🇧🇷",
+  "defaultLocale": "pt",
+  "hemisphere": "sud",
+  "recipeSearchUrl": "https://www.receitas.com.br/busca/"
+}

@@ -1,0 +1,8 @@
+{
+  "code": "jp",
+  "name": "日本",
+  "flag": "🇯🇵",
+  "defaultLocale": "ja",
+  "hemisphere": "nord",
+  "recipeSearchUrl": "https://cookpad.com/search/"
+}

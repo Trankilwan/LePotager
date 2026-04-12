@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
 import { Home, CalendarDays, LayoutGrid, Search } from "lucide-react";
 import clsx from "clsx";
-import { SAISONS, getSaisonDuMois } from "@/lib/legumes";
+import { SAISONS, getSaisonDuMois } from "@/lib/produits";
 import type { Saison } from "@/lib/types";
 import { useSearch } from "@/components/search/SearchContext";
 

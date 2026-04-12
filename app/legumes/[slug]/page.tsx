@@ -2,12 +2,12 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
   legumes,
-  getLegumeBySlug,
-  getSaisonsLegume,
+  getProduitBySlug,
+  getSaisonsProduit,
   SAISONS,
   MOIS_LABELS,
   MOIS_FULL,
-} from "@/lib/legumes";
+} from "@/lib/produits";
 import { ChevronLeft, UtensilsCrossed } from "lucide-react";
 
 interface Props {
@@ -20,11 +20,12 @@ export function generateStaticParams() {
 
 export default async function LegumePage({ params }: Props) {
   const { slug } = await params;
-  const legume = getLegumeBySlug(slug);
+  const legume = getProduitBySlug(slug);
 
-  if (!legume) notFound();
+  // Sécurité pour vérifier le type
+  if (!legume || legume.type !== "legume") notFound();
 
-  const saisons = getSaisonsLegume(legume);
+  const saisons = getSaisonsProduit(legume);
   const primarySaison = saisons[0] ? SAISONS[saisons[0]] : null;
 
   const moisDispoLabels = legume.mois
@@ -144,12 +145,16 @@ export default async function LegumePage({ params }: Props) {
                 <UtensilsCrossed size={18} className="text-stone-600" />
                 <h2 className="text-base md:text-lg font-semibold text-stone-800">Idées recettes</h2>
               </div>
-              <div className="space-y-2">
+              <div className="space-y-3">
                 {legume.recettes.map((r, i) => (
-                  <div key={i} className="flex items-center gap-3 p-3 rounded-xl bg-stone-50 border border-stone-100">
-                    <span className="text-lg">🍽️</span>
-                    <span className="text-stone-700 font-medium text-sm md:text-base">{r}</span>
-                  </div>
+                  <a key={i} href={r.lienRecherche} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-3 rounded-xl bg-white border border-stone-100 shadow-sm hover:shadow-md hover:border-stone-200 transition-all group">
+                    <span className="text-xl md:text-2xl shrink-0">{r.type === 'cru' ? '🥗' : r.type === 'soupe' ? '🥣' : r.type === 'rôti' ? '🥘' : r.type === 'mijoté' ? '🍲' : '🍰'}</span>
+                    <div className="flex-1">
+                       <span className="block text-stone-800 font-medium text-sm md:text-base group-hover:text-stone-900 mb-0.5">{r.nom}</span>
+                       <span className="inline-block text-[10px] uppercase font-bold text-stone-500 bg-stone-100 px-1.5 py-0.5 rounded">{r.type}</span>
+                    </div>
+                    <span className="text-stone-300 group-hover:text-stone-500 shrink-0 font-medium text-lg">→</span>
+                  </a>
                 ))}
               </div>
             </section>

@@ -1,0 +1,8 @@
+{
+  "code": "gb",
+  "name": "United Kingdom",
+  "flag": "🇬🇧",
+  "defaultLocale": "en",
+  "hemisphere": "nord",
+  "recipeSearchUrl": "https://www.bbcgoodfood.com/search?q="
+}

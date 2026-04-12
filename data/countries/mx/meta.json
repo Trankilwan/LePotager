@@ -1,0 +1,8 @@
+{
+  "code": "mx",
+  "name": "México",
+  "flag": "🇲🇽",
+  "defaultLocale": "es",
+  "hemisphere": "nord",
+  "recipeSearchUrl": "https://www.kiwilimon.com/buscador?q="
+}

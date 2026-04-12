@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { legumes, SAISONS, getSaisonsLegume } from "@/lib/legumes";
-import LegumeCard from "@/components/legumes/LegumeCard";
+import { legumes, SAISONS, getSaisonsProduit } from "@/lib/produits";
+import ProduitCard from "@/components/produits/ProduitCard";
 import { Search, LayoutGrid, List } from "lucide-react";
 
 type Filtre = "tous" | "commun" | "rare";
@@ -56,7 +56,7 @@ export default function LegumesPage() {
 
         {/* Filtres + toggle vue */}
         <div className="flex gap-2 mb-6 md:mb-8">
-          <div className="flex gap-2 flex-1">
+          <div className="flex gap-2 flex-1 flex-wrap">
             {filtres.map((f) => (
               <button
                 key={f.value}
@@ -76,7 +76,7 @@ export default function LegumesPage() {
           </div>
 
           {/* Toggle grille / liste */}
-          <div className="flex gap-1 bg-white border border-stone-200 rounded-xl p-1 shrink-0">
+          <div className="flex gap-1 bg-white border border-stone-200 rounded-xl p-1 shrink-0 h-fit">
             <button
               onClick={() => setVue("grille")}
               className={`p-1.5 rounded-lg transition-all ${vue === "grille" ? "bg-stone-800 text-white" : "text-stone-400 hover:text-stone-600"}`}
@@ -109,13 +109,13 @@ export default function LegumesPage() {
             {vue === "grille" ? (
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
                 {legumesFiltres.map((l) => (
-                  <LegumeCard key={l.slug} legume={l} />
+                  <ProduitCard key={l.slug} produit={l} />
                 ))}
               </div>
             ) : (
               <div className="bg-white rounded-2xl border border-stone-200 overflow-hidden">
                 {legumesFiltres.map((legume, idx) => {
-                  const saisons = getSaisonsLegume(legume);
+                  const saisons = getSaisonsProduit(legume);
                   const primarySaison = saisons[0] ? SAISONS[saisons[0]] : null;
                   const isLast = idx === legumesFiltres.length - 1;
 

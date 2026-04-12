@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { Search, X, ArrowRight } from "lucide-react";
-import { legumes, SAISONS, getSaisonsLegume } from "@/lib/legumes";
+import { produits, SAISONS, getSaisonsProduit } from "@/lib/produits";
 import { useSearch } from "./SearchContext";
 import clsx from "clsx";
 
@@ -16,8 +16,8 @@ export default function SearchModal() {
 
   const results = query.trim().length === 0
     ? []
-    : legumes.filter((l) =>
-        l.nom.toLowerCase().includes(query.toLowerCase())
+    : produits.filter((p) =>
+        p.nom.toLowerCase().includes(query.toLowerCase())
       ).slice(0, 8);
 
   // Focus input à l'ouverture
@@ -63,12 +63,12 @@ export default function SearchModal() {
       setSelectedIndex((i) => Math.max(i - 1, 0));
     }
     if (e.key === "Enter" && results[selectedIndex]) {
-      navigate(results[selectedIndex].slug);
+      navigate(results[selectedIndex]);
     }
   }
 
-  function navigate(slug: string) {
-    router.push(`/legumes/${slug}`);
+  function navigate(produit: any) {
+    router.push(`/${produit.type}s/${produit.slug}`);
     close();
   }
 
@@ -91,7 +91,7 @@ export default function SearchModal() {
             <input
               ref={inputRef}
               type="text"
-              placeholder="Rechercher un légume..."
+              placeholder="Rechercher un produit..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               onKeyDown={handleKeyDown}
@@ -119,26 +119,26 @@ export default function SearchModal() {
               {results.length === 0 ? (
                 <div className="text-center py-10 text-stone-400">
                   <p className="text-2xl mb-2">🥲</p>
-                  <p className="text-sm">Aucun légume trouvé pour &ldquo;{query}&rdquo;</p>
+                  <p className="text-sm">Aucun produit trouvé pour &ldquo;{query}&rdquo;</p>
                 </div>
               ) : (
                 <ul className="py-2">
-                  {results.map((legume, i) => {
-                    const saisons = getSaisonsLegume(legume);
+                  {results.map((produit, i) => {
+                    const saisons = getSaisonsProduit(produit);
                     const isSelected = i === selectedIndex;
                     return (
-                      <li key={legume.slug}>
+                      <li key={produit.slug}>
                         <button
-                          onClick={() => navigate(legume.slug)}
+                          onClick={() => navigate(produit)}
                           onMouseEnter={() => setSelectedIndex(i)}
                           className={clsx(
                             "w-full flex items-center gap-3 px-4 py-3 transition-colors text-left",
                             isSelected ? "bg-stone-100" : "hover:bg-stone-50"
                           )}
                         >
-                          <span className="text-2xl shrink-0">{legume.emoji}</span>
+                          <span className="text-2xl shrink-0">{produit.emoji}</span>
                           <div className="flex-1 min-w-0">
-                            <p className="font-medium text-stone-800 text-sm">{legume.nom}</p>
+                            <p className="font-medium text-stone-800 text-sm">{produit.nom} <span className="text-[10px] text-stone-400 font-normal uppercase">({produit.type})</span></p>
                             <div className="flex gap-1.5 mt-0.5 flex-wrap">
                               {saisons.map((s) => {
                                 const cfg = SAISONS[s];
@@ -152,11 +152,11 @@ export default function SearchModal() {
                                   </span>
                                 );
                               })}
-                              {legume.categorie === "rare" && (
-                                <span className="text-xs px-1.5 py-0.5 rounded-full font-medium bg-violet-50 text-violet-700">
-                                  Méconnu
-                                </span>
-                              )}
+                                {produit.categorie === "rare" && (
+                                  <span className="text-xs px-1.5 py-0.5 rounded-full font-medium bg-violet-50 text-violet-700">
+                                    Méconnu
+                                  </span>
+                                )}
                             </div>
                           </div>
                           <ArrowRight size={14} className={clsx("shrink-0 transition-opacity", isSelected ? "opacity-60" : "opacity-0")} />
